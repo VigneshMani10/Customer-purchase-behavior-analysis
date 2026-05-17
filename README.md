@@ -60,9 +60,6 @@ The dataset contains customer shopping transaction records collected from an e-c
 
 * Python
 * Pandas
-* NumPy
-* Matplotlib
-* Seaborn
 
 ### Database
 
@@ -171,55 +168,3 @@ The Power BI dashboard includes:
 * Optimize discount strategies
 * Focus marketing on high-performing customer segments
 * Highlight best-selling and top-rated products in campaigns
-
----
-
-## How to Run the Project
-
-### Step 1: Clone the Repository
-
-```bash
-git clone <your_repository_link>
-```
-
-### Step 2: Install Required Libraries
-
-```bash
-pip install pandas numpy matplotlib seaborn
-```
-
-### Step 3: Run Python Analysis
-
-```bash
-python analysis.py
-```
-
-### Step 4: Import Cleaned Dataset into SQL Server
-
-* Open SQL Server Management Studio (SSMS)
-* Create a database
-* Import the cleaned CSV dataset
-
-### Step 5: Execute SQL Queries
-
-* Run the SQL scripts provided in the project
-
-### Step 6: Open Power BI Dashboard
-
-* Open the `.pbix` file in Power BI Desktop
-
----
-
-## Project Outcome
-
-This project demonstrates practical skills in:
-
-* Data Cleaning
-* Exploratory Data Analysis
-* SQL Querying
-* Data Visualization
-* Business Intelligence
-* Dashboard Development
-* Business Reporting
-
-The project reflects an end-to-end data analytics workflow suitable for real-world business analysis scenarios.
